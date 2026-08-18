@@ -1,0 +1,39 @@
+
+=== Applicant 1 ===
+
+--- Bank Loan Approval Expert System ---
+Enter Annual Income (numeric value): 900000
+Enter CIBIL Score (numeric value): 780
+Enter Any Past Defaults? (yes/no): no
+Final Decision: APPROVED
+
+=== Applicant 2 ===
+
+--- Bank Loan Approval Expert System ---
+Enter Annual Income (numeric value): 650000
+Enter CIBIL Score (numeric value): 720
+Enter Employment History Duration in years (numeric value): 2
+Final Decision: APPROVED (Lower Credit Limit)
+
+=== Applicant 3 ===
+
+--- Bank Loan Approval Expert System ---
+Enter Annual Income (numeric value): 600000
+Enter CIBIL Score (numeric value): 700
+Enter Employment History Duration in years (numeric value): 1
+Final Decision: APPROVED (Lower Credit Limit)
+
+=== Applicant 4 ===
+
+--- Bank Loan Approval Expert System ---
+Enter Annual Income (numeric value): 495000
+Enter CIBIL Score (numeric value): 780
+Final Decision: APPROVED (With Co-Signer)
+
+=== Applicant 5 ===
+
+--- Bank Loan Approval Expert System ---
+Enter Annual Income (numeric value): 1500000
+Enter CIBIL Score (numeric value): 760
+Enter Any Past Defaults? (yes/no): yes
+Final Decision: REJECTED
